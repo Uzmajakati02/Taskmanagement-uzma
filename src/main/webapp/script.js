@@ -518,7 +518,7 @@ document
 
 /* -------------------- AI assistant -------------------- */
 const API_URL =
-  "https://nl6ks1h9a2.execute-api.ap-south-1.amazonaws.com/dev/api-resource";
+  "https://6yy6fmfvvh.execute-api.us-east-1.amazonaws.com/prod";
 
 $("suggestBtn").addEventListener("click", async () => {
   const taskText = $("aiTask").value.trim();
